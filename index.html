@@ -1,64 +1,17 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Maturitní otázky – Informatika</title>
-<style>
-body{
-font-family: Arial;
-margin:40px;
-background:#f5f5f5;
-}
+<h1>Maturitní otázky</h1>
 
-.box{
-background:white;
-padding:20px;
-margin:20px 0;
-border-radius:10px;
-}
+<p>
+Tento web slouží jako studijní pomůcka pro přípravu na maturitu.
+Obsahuje přehled otázek z chemie, biologie a českého jazyka.
+Součástí webu je také kvíz pro ověření znalostí.
+</p>
 
-button{
-padding:10px;
-margin:5px;
-}
-</style>
-</head>
+<h2>Předměty</h2>
 
-<body>
+<ul>
+<li><a href="chemie.html">Chemie</a></li>
+<li><a href="biologie.html">Biologie</a></li>
+<li><a href="cestina.html">Český jazyk</a></li>
+<li><a href="kviz.html">Kvíz</a></li>
+</ul>
 
-<h1>Maturitní otázky z informatiky</h1>
-
-<div class="box">
-<h2>Hardware</h2>
-<p>Hardware je fyzická část počítače.</p>
-</div>
-
-<div class="box">
-<h2>Kvíz</h2>
-
-<p id="question">Co znamená CPU?</p>
-
-<button onclick="check(0)">Centrální procesorová jednotka</button>
-<button onclick="check(1)">Paměť RAM</button>
-<button onclick="check(2)">Pevný disk</button>
-
-<p id="result"></p>
-
-</div>
-
-<script>
-
-function check(answer){
-
-if(answer==0){
-document.getElementById("result").innerText="Správně!";
-}
-else{
-document.getElementById("result").innerText="Špatně.";
-}
-
-}
-
-</script>
-
-</body>
-</html>
